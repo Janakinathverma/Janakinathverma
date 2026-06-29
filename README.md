@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🚀 Full-Stack Developer | 📊 Data Analytics Enthusiast | 🧠 Problem Solver
+### 🚀 Full-Stack Developer | 📊 Data Analytics | 🧠 Problem Solver
 
 ![Full Stack](https://img.shields.io/badge/Full%20Stack-Developer-blue?style=for-the-badge&logo=github)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-yellow?style=for-the-badge&logo=javascript)
