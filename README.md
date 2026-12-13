@@ -27,6 +27,7 @@
 <td width="50%" valign="top">
 
 ### 💡 About Me
+* 🎓 **M.Tech (AI DS)** 2026-28 From Institute of Engineering Technology.
 * 🎓 **B.Tech (IT)** graduate from GL Bajaj Institute.
 * 🔧 Passionate about building **scalable solutions**.
 * 🔬 Curious about **emerging technologies**.
